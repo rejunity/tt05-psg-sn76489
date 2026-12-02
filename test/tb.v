@@ -9,9 +9,9 @@ that can be driven / tested by the cocotb test.py
 // testbench is controlled by test.py
 module tb ();
 
-    // this part dumps the trace to a vcd file that can be viewed with GTKWave
+    // this part dumps the trace to a FST file that can be viewed with GTKWave or Surfer
     initial begin
-        $dumpfile ("tb.vcd");
+        $dumpfile ("tb.fst");
         $dumpvars (0, tb);
         #1;
     end

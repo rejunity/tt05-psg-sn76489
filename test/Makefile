@@ -3,6 +3,7 @@
 
 # defaults
 SIM ?= icarus
+FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
 PROJECT_SOURCES = attenuation.v tone.v noise.v signal_edge.v pwm.v tt_um_rejunity_sn76489.v
